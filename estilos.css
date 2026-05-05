@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif 
+}
+
+
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(3, 220px);
+  gap: 40px;
+  justify-content: center;
+}
+
+
+.tarjeta {
+  display: block;
+  padding: 24px 20px;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  color: #222;
+  text-align: center;
+  text-decoration: none;
+  transition: transform 0.3s ease,
+    opacity 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.tarjeta:hover { 
+  transform: scale(1.08);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+
+.tarjeta img {
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  margin-bottom: 12px;
+  border-radius: 8px;
+}
+
+
+.tarjeta h2 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.tarjeta::after {
+content: attr(data-categoria);
+display: block;
+  margin: 12px 0 25px;
+}
+
+.tarjeta p {
+  font-size: 15px;
+  color: #555;
+}
+
+
+.boton {
+  margin: 20px 10px;
+  padding: 10px 20px;
+  background-color: #000;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+
+}
+
+.boton.activo {
+  background-color: rgba(122, 130, 142, 0.95)
+}
+
+.filtros {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+
+.pagina {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header h1 {
+  margin: 10px 30px;
+  text-align: center;
+}
